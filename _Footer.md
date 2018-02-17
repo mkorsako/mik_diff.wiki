@@ -1,1 +1,2 @@
-sample footer. Nothing to add here
+Sample footer
+Nothing to add here at the moment
